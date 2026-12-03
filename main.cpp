@@ -17,40 +17,18 @@ void greatest_divisor() {
     (void)a;
 }
 
-void digit_sum() {
-    int n = 9081;
-    int total = 0;
-    while (n > 0) {
-        total += n % 10;
-        n /= 10;
-    }
-    (void)total;
-}
-
-void reverse_digits() {
-    int n = 12345;
-    int reversed = 0;
-    while (n > 0) {
-        reversed = reversed * 10 + (n % 10);
-        n /= 10;
-    }
-    (void)reversed;
-}
-
 extern "C" int still_quartz();
-extern "C" void eager_crescent();
-extern "C" void lunar_marble();
-extern "C" void ivory_lantern();
-extern "C" void swift_fjord();
+extern "C" void calm_maple();
+extern "C" void gentle_signal();
+extern "C" void silver_willow();
+extern "C" void quiet_kite();
 
 int main() {
     midpoint_value();
     greatest_divisor();
-    digit_sum();
-    reverse_digits();
-    eager_crescent();
-    lunar_marble();
-    ivory_lantern();
-    swift_fjord();
+    calm_maple();
+    gentle_signal();
+    silver_willow();
+    quiet_kite();
     return still_quartz();
 }
